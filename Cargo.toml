@@ -122,7 +122,7 @@ volta-core = { path = "crates/volta-core" }
 volta-layout = { path = "crates/volta-layout" }
 volta-layout-macro = { path = "crates/volta-layout-macro" }
 volta-migrate = { path = "crates/volta-migrate" }
-walkdir = "2.5.0"
+walkdir = "3.0.0"
 which = "8.0.2"
 windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging"] }
 winreg = "0.56.0"
